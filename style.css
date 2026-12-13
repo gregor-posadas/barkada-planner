@@ -8,7 +8,8 @@
 @media (prefers-color-scheme: dark) {
   :root { --bg: #131416; --card: #1c1d20; --ink: #ecebe7; --muted: #9a9ea5; --line: #2e3034;
     --accent: #2dd4bf; --accent-ink: #062b27; --y: #4ade80; --m: #fbbf24; --n: #f87171;
-    --s100: #14b8a6; --s60: #0f766e; --s20: #134e4a; --s0: #232528; }
+    --s100: #5eead4; --s60: #0d9488; --s20: #134e4a; --s0: #232528; }
+  .cell.s100 { color: #062b27 !important; }
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
