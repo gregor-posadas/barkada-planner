@@ -1,3 +1,4 @@
+/** @OnlyCurrentDoc */
 /**
  * Barkada Planner backend. Paste into Extensions > Apps Script of a Google Sheet,
  * then Deploy > New deployment > Web app (Execute as: Me, Who has access: Anyone).
